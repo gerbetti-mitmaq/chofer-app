@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "chofer-app-490322",
+  "private_key_id": "f90bf40f49201ec4de50c57dbd2b11befecab0a3",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDQ8WpXIuii77S8\nl41xkM08pVEg91pBnC9Ay36tA4EM0yfOW9tt8IkflIp+8aHX/5Un1YrZ/E49hZ+t\nGNfs7pA0/zn/l7vpxa3Rr+K3Y/AYW4vHiBlTg9qUAMLTiOI7V9rKUZS6MfnAtnkr\nd/1qgqh/xhz83KyPLQCkMp32WHizZecTzVWYQOOKZlqkmGVZ5gu6GfdI8j4Bw9UR\nkamUbmBTlQ0FeiZ/PahsqeN6Da03NQYJOBWGfpOTnF4im+iZ3dud6q25EMTl8rzJ\nb/u3p5vPKDNL/B4BtM2OQ5JBJ9JAoiOidpOLJpPB+9+rTh93RQjU8qA608uX3AQ7\nokaoaSzFAgMBAAECggEAI1yQPkIKtDS0VmyhxBQZIAfshJNIQ61es+0cucRLjXOZ\nG4whRWh9lIorrFNRrEA1qqGx17WjOjdIsF9xf8haQJXnZ3HzHBvYEJJfYOE5i63G\nqNTIUIGStxSv5GQYwalbPn1zGdYGak6XkDtE+Mc3JDTPyB3C2JJptuBYKo6LkvTA\nT39gzVV/dCXB1ske2Dtie3ndBw5aI3MtNTi/5e5pU1gq1OtCtM2/IaLXl8fU8/HA\nM8eNzm0+QZn/oSJU7h/GYktTbL++GG1RjV7ECBfQC/78TNgPOCrzKv72cA0HYUn0\nuUNixVF8blKJhYAn8+kdoO0+gXU9UpdAVScK0FSH2wKBgQDoRqfZfVIGs9A7aITF\n7uG3jXl8dppR3bgL2ttkspxa7r3hbDa/SlPSdmxacCSTIhq/7dkbJZkhTI00JctL\nKL5s+L1jBLKGjX+dBwNsWmqlQkKe4xkOATzWG/SH92Ex+QuVs2PA4RhZkQdVwaay\n96Xj/iw7UFnKBG3MJRQTrV2pgwKBgQDmSKuQvvvofZr1LjqpKVjPlxoUnzvi6b+U\nz645AL3O1jCvVHsGW8JnYoBNduk8J57G6ISqujHLEqAeBGLjQCb6u272hwK4cE49\n1E3mRyo9yyIdGQfl3Nnj8c3BRZ9Dc//NY6nQ+YRBppZB7Erq1FONt4Pan34/HPGh\ni9TielymFwKBgFY6DIuPm0jDrdSwC0ITWRWz3lqXCNjFT1KPT4zFRYf4QuMRMg23\nQQDLV5QHN3yrV3TSjhsmzP7wlSa7tQlUucRoXp4Im2GZ27rmZJ3vvtFUlLi5I47w\nZK4zOIbVDe7oPiW3r5tltI1jam6qcgDUMHA/5hmqzXpSRJRZW2emnzOTAoGBALeL\n/JNmZkqssrHxovfp6MutWDBPqt/2B6mIzwjIOoF931ggMd6jjJPywuj7enNj8P4B\nnpylw8JkmhLS1C7llywJ8Su1+MkhWnuVmHGPD3ApVIt0xALGwTUaKjF+WK7e6mi+\noz/ZYT0ilmj8+cmqat5uAz5iGbIcU8u7NHc/qFEJAoGBAL3h95b4JAlcwkaLIatf\n3FITDfN6pkoMaGTw9zTSsK3foUGJRlSIHMDZV0hQiw/hI/LkSRW1Ow+i4zspaqby\nL0xRdxF9mas7I1+XEAfAyrUZPphh/lWn6fYwkzcfGyLbGQXVuKRbprJ7kPpJrBe/\n+43I4b9s0+r1fI+/77FQl0ZJ\n-----END PRIVATE KEY-----\n",
+  "client_email": "chofer-sheets@chofer-app-490322.iam.gserviceaccount.com",
+  "client_id": "110471574921575487418",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/chofer-sheets%40chofer-app-490322.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
