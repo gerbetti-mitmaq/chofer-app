@@ -21,11 +21,11 @@ const VEHICULOS = [
 ]
 
 const MOTIVOS = [
-  'Entrega de mercadería',
-  'Visita a cliente',
-  'Mantenimiento',
-  'Transporte de personal',
-  'Comisión bancaria',
+  'Juan a colegio',
+  'Juan a terapia',
+  'Pablo a colegio',
+  'Pablo a terapia',
+  'Viaje a Ezeiza',
   'Otro',
 ]
 
