@@ -27,7 +27,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         client_email: process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL,
         private_key: process.env.GOOGLE_PRIVATE_KEY,
       },
-      scopes: ['https://www.googleapis.com/auth/drive.file'],
+      scopes: ['https://www.googleapis.com/auth/drive'],
     })
 
     const drive = google.drive({ version: 'v3', auth })
@@ -35,31 +35,28 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     const buffer = Buffer.from(base64.split(',')[1], 'base64')
     const stream = Readable.from(buffer)
 
-    const fileMetadata = {
-      name: filename,
-      parents: process.env.GOOGLE_DRIVE_FOLDER_ID
-        ? [process.env.GOOGLE_DRIVE_FOLDER_ID]
-        : undefined,
-    }
-
-    const media = {
-      mimeType: 'image/jpeg',
-      body: stream,
-    }
+    const folderId = process.env.GOOGLE_DRIVE_FOLDER_ID
 
     const file = await drive.files.create({
-      requestBody: fileMetadata,
-      media,
+      requestBody: {
+        name: filename,
+        parents: folderId ? [folderId] : undefined,
+      },
+      media: {
+        mimeType: 'image/jpeg',
+        body: stream,
+      },
       fields: 'id, webViewLink',
+      supportsAllDrives: true,
     })
 
-    // Make it publicly readable
     await drive.permissions.create({
       fileId: file.data.id!,
       requestBody: {
         role: 'reader',
         type: 'anyone',
       },
+      supportsAllDrives: true,
     })
 
     return res.status(200).json({
